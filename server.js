@@ -3,7 +3,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const publicDirectory = path.join(__dirname, "public");
-const port = Number(process.env.PORT) || 3000;
+const port = Number(process.env.PORT) || 3000; 
+
+///dddojmgg
 
 const server = http.createServer((request, response) => {
   const pathname = new URL(request.url, `http://${request.headers.host}`).pathname;
