@@ -41,3 +41,6 @@ The sample has four manually navigated slides, including a detailed Git and GitH
 
 The start command is `npm start`, defined in `package.json`. To deploy later changes, run the same `az webapp up` command again from this directory. Azure App Service bills for the selected plan; check the current Azure pricing and your subscription before creating resources.
 doing for 1st jsbjsb
+
+
+adding some changes
